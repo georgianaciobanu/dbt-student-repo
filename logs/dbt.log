@@ -1,0 +1,96 @@
+[0m11:37:23.209713 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BEFAF3F620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BEFC39FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BEFC39F890>]}
+
+
+============================== 11:37:23.213741 | 82098aec-a463-4c75-bfb7-004e034da3a8 ==============================
+[0m11:37:23.213741 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:37:23.214724 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Quokka\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:37:23.463456 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Quokka\.dbt
+[0m11:37:23.472317 [debug] [MainThread]: Starter project path: C:\Users\Quokka\Desktop\udemy\dbt-student-repo\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:37:23.521042 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:37:23.522676 [debug] [MainThread]: Command `dbt init` succeeded at 11:37:23.522500 after 0.52 seconds
+[0m11:37:23.523054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BEFD430050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BEFD5017F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BEFC243020>]}
+[0m11:37:23.523434 [debug] [MainThread]: Flushing usage events
+[0m11:37:24.103711 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:30:01.201421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF46FDF620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF48443ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF48443890>]}
+
+
+============================== 12:30:01.205254 | ffa84cbc-75b5-4fb3-b266-c121237b87fb ==============================
+[0m12:30:01.205254 [info ] [MainThread]: Running with dbt=1.11.7
+[0m12:30:01.206182 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Quokka\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:30:01.206816 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Quokka\Desktop\udemy\dbt-student-repo\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:30:01.208579 [debug] [MainThread]: Command `dbt run` failed at 12:30:01.208368 after 0.22 seconds
+[0m12:30:01.209098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF484469E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF49471010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BF482E3130>]}
+[0m12:30:01.209555 [debug] [MainThread]: Flushing usage events
+[0m12:30:01.765597 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:21:19.768675 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F46BB6270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F43AFD590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F4920BC50>]}
+
+
+============================== 10:21:19.773827 | d11e6750-ffe3-4663-b9de-5362a36963b6 ==============================
+[0m10:21:19.773827 [info ] [MainThread]: Running with dbt=1.12.7
+[0m10:21:19.774648 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Quokka\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt deps', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m10:21:19.775823 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Quokka\Desktop\udemy\dbt-student-repo\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m10:21:19.777114 [debug] [MainThread]: Command `dbt deps` failed at 10:21:19.776877 after 0.22 seconds
+[0m10:21:19.777730 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F49216FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F49264EF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F492D4160>]}
+[0m10:21:19.778222 [debug] [MainThread]: Flushing usage events
+[0m10:21:20.393131 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:21:28.078759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233A4806270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233A175D590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233A6E5BC50>]}
+
+
+============================== 10:21:28.082349 | cd551ddb-46ee-4041-9020-19e27bf58523 ==============================
+[0m10:21:28.082349 [info ] [MainThread]: Running with dbt=1.12.7
+[0m10:21:28.083255 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Quokka\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m10:21:28.174211 [info ] [MainThread]: dbt version: 1.12.7
+[0m10:21:28.174809 [info ] [MainThread]: python version: 3.13.17
+[0m10:21:28.175219 [info ] [MainThread]: python path: C:\Users\Quokka\Desktop\udemy\dbt-student-repo\venv\Scripts\python.exe
+[0m10:21:28.175594 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m10:21:28.176026 [info ] [MainThread]: Using profiles dir at C:\Users\Quokka\.dbt
+[0m10:21:28.176389 [info ] [MainThread]: Using profiles.yml file at C:\Users\Quokka\.dbt\profiles.yml
+[0m10:21:28.176714 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Quokka\Desktop\udemy\dbt-student-repo\dbt_project.yml
+[0m10:21:28.177119 [info ] [MainThread]: Configuration:
+[0m10:21:28.177483 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m10:21:28.177802 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m10:21:28.178110 [info ] [MainThread]: Required dependencies:
+[0m10:21:28.178453 [debug] [MainThread]: Executing "git --help"
+[0m10:21:28.230837 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:21:28.231310 [debug] [MainThread]: STDERR: "b''"
+[0m10:21:28.231716 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:21:28.232176 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m10:21:28.232670 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m10:21:28.233026 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Quokka\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m10:21:28.233364 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Quokka\Desktop\udemy\dbt-student-repo\dbt_project.yml> not found
+
+[0m10:21:28.234181 [debug] [MainThread]: Command `dbt debug` failed at 10:21:28.234057 after 0.31 seconds
+[0m10:21:28.234554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233A6F30640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233A6EB4CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000233A6F24490>]}
+[0m10:21:28.234912 [debug] [MainThread]: Flushing usage events
+[0m10:21:28.790817 [debug] [MainThread]: An error was encountered while trying to flush usage events
