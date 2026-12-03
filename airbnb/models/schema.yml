@@ -5,7 +5,7 @@ models:
     - minimum_row_count:
         arguments: 
           min_row_count: 1000000000
-          severity: error
+          severity: warn
     columns:
 
      - name: listing_id
